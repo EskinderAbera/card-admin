@@ -67,7 +67,7 @@ const fetchCards = async (page = 0, limit = 20, searchTerm = "") => {
 const deleteCard = async (cardId: string) => {
   try {
     const response = await fetch(
-      `http://localhost:8041/api/v1/cards/remove/${cardId}`,
+      `https://cardhub.coopbankoromiasc.com/api/v1/cards/remove/${cardId}`,
       {
         method: "DELETE",
       }
